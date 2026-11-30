@@ -1,0 +1,28 @@
+{
+  "command": "run_gari_style_baseline.py --root /mnt/user-data/uploads/URECA-Ganga/Resource-Scalabe and Elastic Relay-BP Acceleration --output step2_out",
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "wall_seconds": 4.4,
+  "sanity_gate": {
+    "dxz": {
+      "first_fit_colours": 42,
+      "lanes": 42,
+      "cycles": 1728,
+      "checks": 1728
+    },
+    "dx": {
+      "first_fit_colours": 42,
+      "lanes": 42,
+      "cycles": 792,
+      "checks": 792
+    },
+    "dz": {
+      "first_fit_colours": 42,
+      "lanes": 42,
+      "cycles": 936,
+      "checks": 936
+    }
+  },
+  "evidence_class": "MODELED cycles; analytic cost rule chosen in this script; not RTL/FPGA/GARI measurement"
+}

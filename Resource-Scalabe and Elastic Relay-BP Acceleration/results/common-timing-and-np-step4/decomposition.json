@@ -1,0 +1,9 @@
+{
+  "total_cycle_ratio": 106360.60018541873,
+  "iteration_count_factor": 56.947213131278644,
+  "cycles_per_iteration_factor": 1860.3211805555557,
+  "edges_per_iteration_factor": 2.024962742175857,
+  "cycles_per_iteration_after_removing_graph_size": 918.694029183277,
+  "note_graph_size": "edges compared: Relay-BP 391,320 vs GARI whole expanded graph 193,248 (not the 57,744 D_X/D_Z block)",
+  "warning": "iteration counts come from different p (0.003 vs 0.002/0.001) and different shot counts; this is a decomposition, not a verdict"
+}

@@ -1,0 +1,28 @@
+
+4. Printing statistics.
+
+=== lay_tile_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    18052 wires
+    34032 wire bits
+       22 public wires
+     3967 public wire bits
+       10 ports
+     2600 port bits
+    12362 cells
+       97   $scopeinfo
+        1   BUFG
+     1024   CARRY4
+       32   DSP48E1
+       44   FDRE
+     1320   IBUF
+       32   INV
+     1910   LUT2
+     2287   LUT3
+     1434   LUT4
+     1775   LUT5
+     1126   LUT6
+     1280   OBUF
+
