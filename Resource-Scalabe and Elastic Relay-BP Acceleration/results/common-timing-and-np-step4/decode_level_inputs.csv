@@ -1,0 +1,8 @@
+item,value,evidence
+Relay-BP N=1 P=4 BA2 mean iterations,190.8828125,"measured-software, p=0.003, 128 shots, includes all relay legs"
+Relay-BP N=1 P=4 BA2 median iterations,75.5,"measured-software, p=0.003"
+Relay-BP N=1 P=4 BA2 mean modeled cycles,617117727.34375,modeled
+GARI paper avg iterations single decoder,2.28,"paper-reported, p=0.001"
+GARI reproduced mean iteration index,3.3519254411969865,"software reproduction, p=0.002, 917,504 shots"
+GARI-style cycles/decode at paper iterations,3949.8399999999997,analytical from paper figures (D_X/D_Z unit only)
+GARI-style cycles/decode at reproduced iterations,5802.127162388393,"analytical, mixes p=0.002 iterations with paper cycle rule"

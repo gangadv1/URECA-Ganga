@@ -1,0 +1,13 @@
+graph,method,memories,success,max_load,min_load,ideal_load,lower_bound_memories,paper_memories,paper_max_load
+dx,first_fit_unlimited,42,True,252,6,189,35,45,345
+dx,least_loaded_greedy,35,False,,,227,35,45,345
+dx,least_loaded_greedy,40,False,,,198,35,45,345
+dx,least_loaded_greedy,45,False,,,176,35,45,345
+dx,first_fit_then_local_balance,42,True,199,132,189,35,45,345
+dx,first_fit_then_local_balance,45,True,183,132,176,35,45,345
+dz,first_fit_unlimited,42,True,267,2,210,35,45,286
+dz,least_loaded_greedy,35,False,,,251,35,45,286
+dz,least_loaded_greedy,40,False,,,220,35,45,286
+dz,least_loaded_greedy,45,False,,,196,35,45,286
+dz,first_fit_then_local_balance,42,True,218,162,210,35,45,286
+dz,first_fit_then_local_balance,45,True,200,162,196,35,45,286

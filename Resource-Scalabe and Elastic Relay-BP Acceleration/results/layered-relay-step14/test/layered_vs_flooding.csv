@@ -1,0 +1,5 @@
+sample_seed,shot,engine,lay_converged,lay_iterations,lay_legs,lay_logical_correct,seconds,flood_converged,flood_iterations,flood_legs,flood_logical_correct
+20260809,0,1,1,113,2,1,2.4,1,37,1,1
+20260809,0,0,1,109,2,1,2.6,1,37,1,1
+20260809,1,0,1,98,2,1,0.8,1,51,1,1
+20260809,1,1,1,96,2,1,0.8,1,51,1,1
