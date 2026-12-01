@@ -1,0 +1,3 @@
+layout,faults,chunks,extra_subsets,check_cycles,convergence_cycles,variable_baseline,variable_channel_bound,variable_W1,variable_W2,iter_baseline,variable_saving_pct_baseline,iter_saving_pct_baseline,iter_channel_bound,variable_saving_pct_channel_bound,iter_saving_pct_channel_bound,iter_W1,variable_saving_pct_W1,iter_saving_pct_W1,iter_W2,variable_saving_pct_W2,iter_saving_pct_W2
+original,67752,126288,106068,508753,790855,2489173,997512,1133017,997515,3788781,0.0,0.0,2297120,59.9,39.4,2432625,54.5,35.8,2297123,59.9,39.4
+BA2,67752,126288,0,508753,747049,1958833,785376,920881,785379,3214635,0.0,0.0,2041178,59.9,36.5,2176683,53.0,32.3,2041181,59.9,36.5
