@@ -138,14 +138,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", type=Path, default=HERE.parents[1], help="project directory")
     ap.add_argument("--output", type=Path, required=True, help="fresh directory; must not exist")
-    ap.add_argument("--step1-csv", type=Path, default=HERE.parent / "gari-folding-comparison-step1/folding_on_gari_graphs.csv")
+    ap.add_argument("--step1-csv", type=Path, default=HERE.parent / "folding-model-on-gari-graphs/folding_on_gari_graphs.csv")
     ap.add_argument("--P", default="2,4,8")
     a = ap.parse_args()
     if a.output.exists():
         sys.exit(f"refusing to write into existing directory: {a.output}")
     a.output.mkdir(parents=True)
     root = a.root.resolve()
-    s1 = load_module("step1", HERE.parent / "gari-folding-comparison-step1/run_folding_on_gari_graphs.py")
+    s1 = load_module("step1", HERE.parent / "folding-model-on-gari-graphs/run_folding_on_gari_graphs.py")
     cache = root / "results/gari-same-stim-adapter/graph_cache"
     graphs = s1.load_graphs(cache, ["dx", "dz", "dxz"])
     flooding = {}

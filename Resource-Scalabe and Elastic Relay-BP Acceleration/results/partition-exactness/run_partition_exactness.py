@@ -24,7 +24,7 @@ def partition(H, k, how, seed=2):
     C, V = H.shape
     if how == "random":
         rng = np.random.default_rng(seed); pc = np.arange(C) % k; pv = np.arange(V) % k; rng.shuffle(pc); rng.shuffle(pv); return pc, pv
-    spec = importlib.util.spec_from_file_location("pe", Path(__file__).resolve().parent.parent / "partitioned-engine-step7/run_partitioned_engine.py")
+    spec = importlib.util.spec_from_file_location("pe", Path(__file__).resolve().parent.parent / "partitioned-engine/run_partitioned_engine.py")
     pe = importlib.util.module_from_spec(spec); spec.loader.exec_module(pe)
     p = pe.partition(H, k, how, seed); return p[:C], p[C:]
 

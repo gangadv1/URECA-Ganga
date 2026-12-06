@@ -10,7 +10,7 @@ from scipy import sparse
 from multiprocessing import Pool
 MODE, PKG, OUT, NSH = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]), int(sys.argv[4]); MEM = int(sys.argv[5]) if len(sys.argv) > 5 else 1
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]
-GARI_AD = HERE.parent / "gari-640-step17" / "adapter"
+GARI_AD = HERE.parent / "gari-640-shot-run" / "adapter"
 with np.load(PKG / os.environ.get("SAMPLES_FILE", "circuit_samples.npz")) as d: SYN, LOG = d["detectors"], d["observables"]
 with np.load(PKG / "faults.npz") as d: PROB = d["probabilities"].copy()
 _g = None
@@ -34,7 +34,7 @@ def gari_job(i):
     pred = (a._data["l_dz"] @ win[0][a.nx:a.nx + a.nz]) % 2
     return dict(shot=i, converged=1, iterations=win[1], logical_correct=int(np.array_equal(pred, LOG[i])))
 def relay_init():
-    sys.path[:0] = [str(ROOT / "reference"), str(ROOT / "results/n1-vs-n2-hardware-latency"), str(ROOT / "fpga/verification/parallel_n2"), str(HERE.parent / "layered-relay-step14")]
+    sys.path[:0] = [str(ROOT / "reference"), str(ROOT / "results/n1-vs-n2-hardware-latency"), str(ROOT / "fpga/verification/parallel_n2"), str(HERE.parent / "layered-relay-bp-software-variant")]
     os.environ["RBP_ROOT"] = str(ROOT)
     import run_layered_relay as L
     with np.load(PKG / "edge_lists.npz") as d: de, oe = d["detector_edges"], d["observable_edges"]

@@ -1,5 +1,5 @@
 import pandas as pd, glob, sys
-base=pd.read_csv('../layered-heldout-step22/out/heldout_layered.csv'); base=base[base.engine==0]
+base=pd.read_csv('../layered-relay-bp-heldout-check/out/heldout_layered.csv'); base=base[base.engine==0]
 for f in sorted(glob.glob(sys.argv[1]), key=lambda x:int(x.split('delta')[1][:-4])):
     d=pd.read_csv(f); m=d.merge(base[['seed_index','shot','iterations','converged','logical_correct']],on=['seed_index','shot'],suffixes=('','_base'))
     full=(m.iterations_base*m.nnz)

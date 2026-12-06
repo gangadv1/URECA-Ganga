@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /mnt/user-data/outputs/accuracy-frontier-step18
+cd /mnt/user-data/outputs/accuracy-frontier
 export SAMPLES_FILE=circuit_samples_10k.npz
 python3 run_frontier.py gari pkg_p0.005 results/gari_k1_10k.csv 10000 1 > g1_10k.log 2>&1
 python3 run_frontier.py gari pkg_p0.005 results/gari_k24_10k.csv 10000 24 > g24_10k.log 2>&1
