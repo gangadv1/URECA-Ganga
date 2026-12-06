@@ -1,0 +1,3 @@
+layout,check_baseline,variable_baseline,convergence_baseline,check_bound,variable_bound,convergence_bound,iter_baseline,iter_bound,iter_bound_saving_pct,iter_bound_speedup
+original,508753,2489173,790855,301104,997512,264194,3788781,1562810,58.8,2.42
+BA2,508753,1958833,747049,301104,785376,249592,3214635,1336072,58.4,2.41

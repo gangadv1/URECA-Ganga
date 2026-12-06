@@ -1,0 +1,7 @@
+{
+  "evidence": "modeled, static structure only",
+  "P": 4,
+  "graph": "graphs/generated/gross_circuit_level/memory_Z_r12_p0p003",
+  "runtime_s": 26.60284947100081,
+  "note": "'original' = plain address-modulo-4 of original IDs"
+}

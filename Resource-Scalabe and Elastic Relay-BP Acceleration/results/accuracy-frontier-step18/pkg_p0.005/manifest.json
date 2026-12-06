@@ -1,0 +1,82 @@
+{
+  "circuit": {
+    "final_noise_disabled_measurement_count": 1,
+    "final_perfect_measurement": true,
+    "has_final_noise_disabled_measurement": true,
+    "memory_basis": "Z",
+    "noise_model": "uniform_circuit",
+    "noise_probability_values": [
+      0.005
+    ],
+    "noisy_instruction_count": 12298,
+    "noisy_qec_rounds": 12,
+    "physical_error_probability": 0.005,
+    "stim_version": "1.16.0",
+    "tick_count": 132
+  },
+  "graph": {
+    "code": "BB [[144,12,12]]",
+    "detector_count": 1728,
+    "detector_edge_count": 391320,
+    "detector_incidence_sha256": "9c8166b4e36dbbca20509b1a499621def51d2c1a31edf9ec722a6fe54e7bff0e",
+    "fault_count": 67752,
+    "logical_edge_count": 110971,
+    "observable_count": 12,
+    "tier": "tier-2-circuit-level"
+  },
+  "notes": [
+    "The exact full hypergraph DEM is retained; no graphlike decomposition was forced.",
+    "Logical masks are the fault-to-observable incidence in faults.npz and edge_lists.npz.",
+    "This package is separate from and does not replace the Tier-1 package."
+  ],
+  "provenance": {
+    "artifact_hashes": {
+      "circuit.stim": "a75a7c020ccc28ea83549b1d742410d08d22e603b126700cea098dd5965a5a21",
+      "circuit_samples.npz": "a7bf3f66f20da7adcd1367fe01b7c13f6c7c1459d3dd1dbfb0d585c92ccc22ae",
+      "dem_samples.npz": "38b97660f3146bfebd9a2d15b8328f789c19c97663665eacef30245c222a116d",
+      "detector_coordinates.npz": "a00c2d9da64083b30f1ca27bb373f28e166e2f4c8bd4281b5c05cedbd4533deb",
+      "detector_error_model.dem": "e21d4271c7bf8da98d3b368ba59cfd155bb373348fa75bc473fb5065463287bb",
+      "edge_lists.npz": "9c8166b4e36dbbca20509b1a499621def51d2c1a31edf9ec722a6fe54e7bff0e",
+      "faults.npz": "b68e7880f00aad1b2918c175835788e9ec38be602f69e8ddb68c78ff87467973",
+      "incidence.csv": "22145d6925a7792034e348168b25848131f83459da4ed5c0cb0bd59b3de49c56",
+      "package.json": "824b5d0cb4adbac6da1acc12da99a45300e64cd9d912e7903799f998f3fd3a6b"
+    },
+    "artifact_path_base": "manifest_directory",
+    "artifact_paths": [
+      "circuit.stim",
+      "detector_error_model.dem",
+      "faults.npz",
+      "edge_lists.npz",
+      "detector_coordinates.npz",
+      "incidence.csv",
+      "circuit_samples.npz",
+      "dem_samples.npz",
+      "package.json"
+    ],
+    "project_git_commit": "e71cb3a2eb3a73a190ed4a1f6b291f8528d3d669",
+    "source_circuit_sha256": "a75a7c020ccc28ea83549b1d742410d08d22e603b126700cea098dd5965a5a21",
+    "upstream_commit": "d185194ba0cb4101ced4340d82b2ee6d42f225f0",
+    "upstream_repository": "https://github.com/trmue/relay",
+    "upstream_source_blob_sha1": "6b2bde639bdb217c87227dfff1c3633f11de8279",
+    "upstream_source_path": "tests/testdata/bicycle_bivariate/circuit=bicycle_bivariate_144_12_12_memory_Z,distance=12,rounds=12,error_rate=0.005,noise_model=uniform_circuit,basis=CX,A=x^3+y+y^2,B=y^3+x+x^2.stim"
+  },
+  "sampling": {
+    "circuit_detector_shape": [
+      1000,
+      1728
+    ],
+    "circuit_observable_shape": [
+      1000,
+      12
+    ],
+    "dem_fault_shape": [
+      1000,
+      67752
+    ],
+    "extracted_incidence_verified_against_dem_samples": true,
+    "fixed_seed_reproducible": true,
+    "seed": 20261116,
+    "shots": 1000
+  },
+  "schema_version": 1
+}
