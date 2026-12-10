@@ -1,0 +1,35 @@
+
+4. Printing statistics.
+
+=== relay_bp_single_engine_memory_p4_pipe ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    21933 wires
+   215595 wire bits
+      248 public wires
+     3011 public wire bits
+       54 ports
+      730 port bits
+    19231 cells
+       19   $scopeinfo
+        1   BUFG
+      593   CARRY4
+        1   DSP48E2
+     2213   FDRE
+      242   FDSE
+      296   IBUF
+      104   INV
+     3648   LUT2
+     1177   LUT3
+     1539   LUT4
+     4650   LUT5
+     3129   LUT6
+        8   MUXF7
+        1   MUXF8
+      434   OBUF
+        8   RAM32M16
+       28   RAM64M8
+      260   RAMB18E2
+      880   RAMB36E2
+

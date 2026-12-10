@@ -1,0 +1,29 @@
+
+4. Printing statistics.
+
+=== relay_bp_gamma_rng ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      735 wires
+     1531 wire bits
+       20 public wires
+      323 public wire bits
+       19 ports
+      322 port bits
+      915 cells
+        1   BUFG
+       29   CARRY4
+      180   FDRE
+       38   FDSE
+      104   IBUF
+       34   INV
+      104   LUT2
+       21   LUT3
+       90   LUT4
+       31   LUT5
+       62   LUT6
+        2   MUXF7
+        1   MUXF8
+      218   OBUF
+

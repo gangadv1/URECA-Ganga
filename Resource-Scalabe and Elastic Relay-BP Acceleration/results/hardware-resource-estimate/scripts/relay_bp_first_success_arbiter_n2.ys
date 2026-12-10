@@ -1,0 +1,4 @@
+read_slang -j 1 --single-unit --top relay_bp_first_success_arbiter_n2 rtl/relay_bp_gamma_rng.sv rtl/relay_bp_first_success_arbiter_n2.sv
+hierarchy -top relay_bp_first_success_arbiter_n2
+synth_xilinx -family xcup -top relay_bp_first_success_arbiter_n2 -flatten
+tee -o stat_relay_bp_first_success_arbiter_n2.txt stat
