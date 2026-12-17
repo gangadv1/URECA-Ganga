@@ -38,3 +38,25 @@ gives 2.2x GARI at W=256, conservative (natural order, recompute sweeps) gives 7
 - Reordered iterations (76.5, 60.8) were measured with the W=256 check order and reused for other W.
 - The speed-up vs current mixes the pipelined flooding estimate (264M, not run) with modeled layered cycles.
 - GARI's graph has about half as many edges per check as this graph, so the ratio to GARI is not like for like.
+
+## Time versus area (`area_time_table.csv`, `area_time_table.py`)
+Cycles are the modeled "middle" scenario, N=1. Area columns: check-tile logic from Yosys counts of the layered check-update tile
+(generic Xilinx 7-series mapping, `results/layered-engine-cycle-model/rtl`, W=256 extrapolated linearly); BRAM is an ANALYTICAL
+estimate from memory bits (beliefs 22 bit and prior/gamma in W banks; messages and edge-index in wide words; BRAM18 granularity).
+| W | Check-tile LUT | DSP | BRAM36-equiv (analytical) | Cycles per decode | x GARI ref |
+|---|---|---|---|---|---|
+| 16 | 4.3k | 16 | 477 | 4.51M | 19.5 |
+| 32 | 8.5k | 32 | 485 | 2.51M | 10.9 |
+| 64 | 17.0k | 64 | 533 | 1.46M | 6.3 |
+| 128 | 33.8k | 128 | 565 | 0.92M | 4.0 |
+| 256 | about 67.6k | 256 | 757 | 0.62M | 2.7 |
+| Flooding engine today (Yosys, UltraScale+) | 14.1k (whole engine) | 1 | 1,010 | about 264M (estimate) | about 1,100 |
+
+- Memory is not the cost of the layered design: its BRAM (477 to 757) is below today's engine (1,010) because it keeps fewer arrays,
+  and BRAM grows slowly with W. The cost is logic and DSPs in the check tile: DSPs equal W, and LUTs grow linearly with W.
+- Doubling W roughly doubles the logic but cuts cycles by only 1.5x to 1.8x, so the best trade-off is at a moderate W (about 64 to 128).
+- W=64: about 17k LUTs, 64 DSPs, about 533 BRAM for a design that is modeled 181x faster than today and 6.3x GARI's cycle count.
+
+Limits: the area excludes the crossbar between banks (GARI reports 10 to 20 percent routing overhead), the check-order ROM, the relay
+blend unit and the controller; tile counts use a different tool mapping (7-series) than the flooding engine count (UltraScale+), so
+the comparison is rough; BRAM is analytical, not synthesized; no Fmax, so cycles cannot become time.
