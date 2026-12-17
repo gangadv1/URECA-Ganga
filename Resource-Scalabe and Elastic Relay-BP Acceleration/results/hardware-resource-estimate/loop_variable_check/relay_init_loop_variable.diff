@@ -1,0 +1,12 @@
+25c25
+<  logic[3:0]seen_banks;integer lane,bank;
+---
+>  logic[3:0]seen_banks;integer lane,bank,slane;
+53c53
+<      for(lane=0;lane<P;lane=lane+1)if(rsp_mask[lane])begin if(rsp_addr[lane]!=position+lane)`RELAY_BP_ASSERT_FAIL("edge response address mismatch");fault_cache[lane]<=rsp_data[lane][VW-1:0];end
+---
+>      for(slane=0;slane<P;slane=slane+1)if(rsp_mask[slane])begin if(rsp_addr[slane]!=position+slane)`RELAY_BP_ASSERT_FAIL("edge response address mismatch");fault_cache[slane]<=rsp_data[slane][VW-1:0];end
+59c59
+<      for(lane=0;lane<P;lane=lane+1)if(rsp_mask[lane])begin if(rsp_addr[lane]!=fault_cache[lane])`RELAY_BP_ASSERT_FAIL("prior gather address mismatch");prior_cache[lane]<=rsp_data[lane][17:0];end
+---
+>      for(slane=0;slane<P;slane=slane+1)if(rsp_mask[slane])begin if(rsp_addr[slane]!=fault_cache[slane])`RELAY_BP_ASSERT_FAIL("prior gather address mismatch");prior_cache[slane]<=rsp_data[slane][17:0];end

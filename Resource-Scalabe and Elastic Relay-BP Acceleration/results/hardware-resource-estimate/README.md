@@ -26,7 +26,23 @@ N=4, 8, 16 are linear extrapolations (not synthesized; no arbiter for N>2 exists
 - Not synthesized as one N=2 top: that run did not finish in over an hour, so N=2 is a sum of parts.
 - No Fmax, no place-and-route, no power. Yosys counts are estimates; Vivado numbers will differ.
 - Cycle columns are modeled and predate the pipelining speed-up; they are not FPGA time.
-- Yosys warned of conflicting drivers on a signal in the relay-init controller (`lane`); the LUT count
-  may shift slightly once that is cleaned up. Not investigated.
+- Yosys prints "multiple conflicting drivers" warnings. They all have one cause: a shared `integer`
+  loop index (`lane`, `i`) used in both a combinational and a clocked block (check, convergence and
+  relay-init controllers, and the memory fabric). A loop index is unrolled to constants and costs no hardware.
+  Checked on the relay-init controller: giving the clocked block its own index (`loop_variable_check/`)
+  leaves the N=2 simulation outputs identical (stall 0/0 and 0/7, 0 failures) and changes the engine LUT
+  count from 14,143 to 14,111 (ABC noise, 0.2%); BRAM is unchanged. The repo RTL was not edited.
 - BRAM dominates: ~1,010 BRAM36-equiv per engine, and every engine holds its own copy of the graph.
 - Only P=4 exists in RTL; P=8 is not synthesized.
+
+## Running real Vivado OOC synthesis (`vivado_ooc/`)
+```sh
+cd vivado_ooc
+./run_all.sh <target-part> 4.0      # synthesis only, 4 ns clock target (250 MHz)
+# then, for place and route (realistic Fmax and power):
+vivado -mode batch -source synth_ooc.tcl -tclargs relay_bp_single_engine_memory_p4_pipe <target-part> 4.0 1
+```
+- Needs Vivado installed and the professor's target FPGA part (the default in the script is a placeholder).
+- `parse_vivado_util.py` collects LUT/FF/BRAM/DSP into `vivado_resources.csv`. It has not been tested on a
+  real Vivado report; check the first output by eye against the `.rpt` files.
+- None of the Vivado scripts were run here (no Vivado available).
