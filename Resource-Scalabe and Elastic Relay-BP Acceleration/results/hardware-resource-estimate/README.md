@@ -22,8 +22,27 @@ engines-vs-time trade-off can be stated in hardware resources instead of lanes.
 N=1 = engine + RNG; N=2 = 2 x (engine + RNG) + arbiter (sum of separately synthesized parts).
 N=4, 8, 16 are linear extrapolations (not synthesized; no arbiter for N>2 exists).
 
+## Where the area goes (one engine, hierarchical, `breakdown_engine_hierarchical.csv`)
+| Block | LUT | FF | BRAM36-equiv |
+|---|---|---|---|
+| Memory fabric: RAM banks | 4,693 | 120 | 894 |
+| Memory fabric: control/glue | 7,790 | 300 | 0 |
+| Variable controller | 1,837 | 1,221 | 0 |
+| Check controller | 1,520 | 470 | 72 |
+| Convergence controller | 663 | 357 | 0 |
+| Relay-init controller | 448 | 398 | 0 |
+| Datapath helpers, engine glue | 1,327 | 441 | 44 |
+| **Total** | **18,278** | **3,307** | **1,010** |
+
+The memory fabric is about 68% of the logic and about 89% of the BRAM. The four controllers together are only about 4.5k LUT.
+(N=2 breakdown: `breakdown_n2_top_hierarchical.csv`; its "engine glue / other" row also contains the first-success arbiter.)
+
 ## Limits (read before quoting)
-- Not synthesized as one N=2 top: that run did not finish in over an hour, so N=2 is a sum of parts.
+- Flattened N=2 synthesis did not finish in over an hour. The full N=2 top was then synthesized hierarchically
+  (each block once, no flattening): 37,594 LUT, 7,414 FF, 2,020 BRAM36-equiv, 2 DSP. Hierarchical numbers are
+  higher than flattened ones (about +30% LUT for one engine: 18,278 vs 14,111) because blocks are not optimized
+  across their boundaries, so treat flattened as the best estimate and hierarchical as an upper bound on logic.
+  BRAM is identical either way.
 - No Fmax, no place-and-route, no power. Yosys counts are estimates; Vivado numbers will differ.
 - Cycle columns are modeled and predate the pipelining speed-up; they are not FPGA time.
 - Yosys prints "multiple conflicting drivers" warnings. They all have one cause: a shared `integer`
