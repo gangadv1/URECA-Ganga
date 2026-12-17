@@ -37,3 +37,18 @@ The score is what the folding costs in the decoder: retries (bank collisions) an
 - Single run per rule (random: 2 seeds). No optimal solution or lower bound on retries is known, so no folding
   ratio against OPT can be given (OPT is NP-hard).
 - Modeled structural cycles, not FPGA time.
+
+## P sweep (P = 2, 4, 8, 16) - `ordering_comparison_P_sweep.csv`, `run_orderings_P_sweep.py`
+Same heuristics and evaluator, reconfigured per P with the `configure(P)` of `results/folding-factor-sweep`.
+The P=4 largest-degree-first row reproduces the 142,612 retries above.
+
+| P | Modulo retries | Largest-degree first (BA1) | Least-degree first | Smallest-last | DSATUR | Random |
+|---|---|---|---|---|---|---|
+| 2 | 300,070 | 106,251 (-64.6%) | 116,749 (-61.1%) | 127,143 (-57.6%) | 127,677 (-57.5%) | 133,808 (-55.4%) |
+| 4 | 336,291 | 142,612 (-57.6%) | 154,819 (-54.0%) | 156,951 (-53.3%) | 160,908 (-52.2%) | 164,141 (-51.2%) |
+| 8 | 254,611 | 110,060 (-56.8%) | 115,294 (-54.7%) | 117,947 (-53.7%) | 119,439 (-53.1%) | 122,121 (-52.0%) |
+| 16 | 164,560 | 67,868 (-58.8%) | 70,673 (-57.1%) | 74,658 (-54.6%) | 74,884 (-54.5%) | 75,877 (-53.9%) |
+
+Structural cycles fall by about 9% to 11% at every P (largest-degree first: -6.7%, -10.0%, -11.2%, -9.9%).
+Lane utilization with the best heuristic: 0.86, 0.67, 0.49, 0.31 at P = 2, 4, 8, 16, so extra lanes sit idle.
+Largest-degree-first is the best order at every P. Still modeled structural cycles, not FPGA time.
