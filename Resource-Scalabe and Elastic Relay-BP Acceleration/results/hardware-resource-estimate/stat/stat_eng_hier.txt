@@ -1,0 +1,458 @@
+
+4. Printing statistics.
+
+=== relay_bp_bias18$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      155 wires
+      321 wire bits
+        7 public wires
+      110 public wire bits
+        5 ports
+       60 port bits
+       51 cells
+       11   CARRY4
+        1   DSP48E2
+       39   LUT2
+        2 submodules
+        1   relay_bp_round_div16$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u.rounder
+        1   relay_bp_sat18$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u.limiter
+
+=== relay_bp_check_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.check_u ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3071 wires
+    16729 wire bits
+       51 public wires
+      963 public wire bits
+       25 ports
+      653 port bits
+     2387 cells
+      219   CARRY4
+      433   FDRE
+       37   FDSE
+       88   INV
+      322   LUT2
+      264   LUT3
+      366   LUT4
+      270   LUT5
+      298   LUT6
+       12   MUXF7
+        6   MUXF8
+       72   RAMB36E2
+
+=== relay_bp_convergence_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.conv_u ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1561 wires
+     3565 wire bits
+       52 public wires
+      845 public wire bits
+       30 ports
+      697 port bits
+     1160 cells
+      117   CARRY4
+      357   FDRE
+       14   INV
+      175   LUT2
+       44   LUT3
+      249   LUT4
+      135   LUT5
+       60   LUT6
+        1   MUXF7
+        8   RAM32M16
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.decision_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       23 wires
+      849 wire bits
+        7 public wires
+      273 public wire bits
+        7 ports
+      273 port bits
+        4 cells
+        4   RAMB36E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.edge_fault_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1836 wires
+    32709 wire bits
+        7 public wires
+      401 public wire bits
+        7 ports
+      401 port bits
+     1277 cells
+       20   FDRE
+      156   LUT2
+        9   LUT3
+      271   LUT4
+      433   LUT5
+      196   LUT6
+      192   RAMB36E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.gamma_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      183 wires
+     5601 wire bits
+        7 public wires
+      305 public wire bits
+        7 ports
+      305 port bits
+       76 cells
+        8   FDRE
+       12   LUT3
+       20   LUT5
+       36   RAMB18E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.marginal_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      889 wires
+    12941 wire bits
+        7 public wires
+      409 public wire bits
+        7 ports
+      409 port bits
+      704 cells
+       20   FDRE
+      100   LUT2
+        8   LUT3
+      220   LUT4
+      288   LUT6
+       68   RAMB18E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.mu_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1887 wires
+    32969 wire bits
+        7 public wires
+      409 public wire bits
+        7 ports
+      409 port bits
+     1328 cells
+       20   FDRE
+      156   LUT2
+       12   LUT3
+      282   LUT4
+      456   LUT5
+      210   LUT6
+      192   RAMB36E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.nu_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1887 wires
+    32969 wire bits
+        7 public wires
+      409 public wire bits
+        7 ports
+      409 port bits
+     1328 cells
+       20   FDRE
+      156   LUT2
+       12   LUT3
+      282   LUT4
+      456   LUT5
+      210   LUT6
+      192   RAMB36E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.permutation_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1007 wires
+    33641 wire bits
+        7 public wires
+      417 public wire bits
+        7 ports
+      417 port bits
+      324 cells
+        8   FDRE
+       12   LUT3
+       76   LUT5
+      228   RAMB36E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.prior_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      889 wires
+    12941 wire bits
+        7 public wires
+      409 public wire bits
+        7 ports
+      409 port bits
+      704 cells
+       20   FDRE
+      100   LUT2
+        8   LUT3
+      220   LUT4
+      288   LUT6
+       68   RAMB18E2
+
+=== relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.syndrome_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      223 wires
+      537 wire bits
+        7 public wires
+      273 public wire bits
+        7 ports
+      273 port bits
+       76 cells
+        4   FDRE
+        8   LUT3
+       28   LUT4
+        8   LUT5
+       28   RAM64M8
+
+=== relay_bp_memory_fabric_p4$relay_bp_single_engine_memory_p4_pipe.memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     6433 wires
+    19677 wire bits
+       44 public wires
+     1225 public wire bits
+       25 ports
+      629 port bits
+     8153 cells
+       18   CARRY4
+      300   FDRE
+        3   INV
+     1319   LUT2
+     1128   LUT3
+     1592   LUT4
+     2608   LUT5
+     1143   LUT6
+       28   MUXF7
+       14   MUXF8
+       11 submodules
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.decision_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.edge_fault_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.gamma_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.marginal_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.mu_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.nu_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.permutation_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.prior_memory
+        1   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.syndrome_memory
+        1   relay_bp_scalar_sync_ram$relay_bp_single_engine_memory_p4_pipe.memory.check_pointer_memory
+        1   relay_bp_scalar_sync_ram$relay_bp_single_engine_memory_p4_pipe.memory.variable_pointer_memory
+
+=== relay_bp_relay_init_controller_p4$relay_bp_single_engine_memory_p4_pipe.relay_u ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      822 wires
+     2444 wire bits
+       39 public wires
+      920 public wire bits
+       28 ports
+      747 port bits
+      917 cells
+       63   CARRY4
+      398   FDRE
+        8   INV
+      164   LUT2
+       14   LUT3
+       86   LUT4
+      179   LUT5
+        5   LUT6
+
+=== relay_bp_round_div16$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u.rounder ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      221 wires
+      374 wire bits
+        3 public wires
+       76 public wire bits
+        2 ports
+       50 port bits
+      107 cells
+       19   CARRY4
+       45   INV
+        2   LUT2
+       41   LUT3
+
+=== relay_bp_sat18$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u.limiter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       48 wires
+      100 wire bits
+        3 public wires
+       44 public wire bits
+        3 ports
+       44 port bits
+       36 cells
+        4   CARRY4
+        2   INV
+        5   LUT2
+       17   LUT3
+        4   LUT5
+        4   LUT6
+
+=== relay_bp_scalar_sync_ram$relay_bp_single_engine_memory_p4_pipe.memory.check_pointer_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      496 wire bits
+        8 public wires
+       64 public wire bits
+        8 ports
+       64 port bits
+        4 cells
+        1   FDRE
+        3   RAMB18E2
+
+=== relay_bp_scalar_sync_ram$relay_bp_single_engine_memory_p4_pipe.memory.variable_pointer_memory ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      508 wires
+    13037 wire bits
+        8 public wires
+       76 public wire bits
+        8 ports
+       76 port bits
+      252 cells
+        6   FDRE
+       25   LUT2
+        2   LUT3
+       58   LUT4
+       76   LUT6
+       85   RAMB18E2
+
+=== relay_bp_single_engine_memory_p4_pipe ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2356 wires
+     7099 wire bits
+      143 public wires
+     3039 public wire bits
+       54 ports
+      730 port bits
+     2318 cells
+        1   BUFG
+       93   CARRY4
+      433   FDRE
+        1   FDSE
+      296   IBUF
+        6   INV
+      316   LUT2
+       89   LUT3
+      318   LUT4
+      298   LUT5
+       33   LUT6
+      434   OBUF
+        5 submodules
+        1   relay_bp_check_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.check_u
+        1   relay_bp_convergence_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.conv_u
+        1   relay_bp_memory_fabric_p4$relay_bp_single_engine_memory_p4_pipe.memory
+        1   relay_bp_relay_init_controller_p4$relay_bp_single_engine_memory_p4_pipe.relay_u
+        1   relay_bp_variable_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.var_u
+
+=== relay_bp_variable_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.var_u ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3157 wires
+     7347 wire bits
+      101 public wires
+     1746 public wire bits
+       34 ports
+      872 port bits
+     3287 cells
+      213   CARRY4
+     1017   FDRE
+      204   FDSE
+       16   INV
+      524   LUT2
+      144   LUT3
+      189   LUT4
+      694   LUT5
+      286   LUT6
+        1 submodules
+        1   relay_bp_bias18$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+    24493 relay_bp_single_engine_memory_p4_pipe
+     2387 relay_bp_check_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.check_u
+     1160 relay_bp_convergence_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.conv_u
+     8153 relay_bp_memory_fabric_p4$relay_bp_single_engine_memory_p4_pipe.memory
+        4   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.decision_memory
+     1277   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.edge_fault_memory
+       76   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.gamma_memory
+      704   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.marginal_memory
+     1328   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.mu_memory
+     1328   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.nu_memory
+      324   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.permutation_memory
+      704   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.prior_memory
+       76   relay_bp_four_bank_ram$relay_bp_single_engine_memory_p4_pipe.memory.syndrome_memory
+        4   relay_bp_scalar_sync_ram$relay_bp_single_engine_memory_p4_pipe.memory.check_pointer_memory
+      252   relay_bp_scalar_sync_ram$relay_bp_single_engine_memory_p4_pipe.memory.variable_pointer_memory
+      917 relay_bp_relay_init_controller_p4$relay_bp_single_engine_memory_p4_pipe.relay_u
+     3287 relay_bp_variable_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.var_u
+       51   relay_bp_bias18$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u
+      107     relay_bp_round_div16$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u.rounder
+       36     relay_bp_sat18$relay_bp_single_engine_memory_p4_pipe.var_u.bias_u.limiter
+
+        +----------Count including submodules.
+        | 
+    27176 wires
+   236346 wire bits
+      522 public wires
+    12413 public wire bits
+      285 ports
+     7927 port bits
+        - memories
+        - memory bits
+        - processes
+    24493 cells
+        1   BUFG
+      757   CARRY4
+        1   DSP48E2
+     3065   FDRE
+      242   FDSE
+      296   IBUF
+      182   INV
+     3559   LUT2
+     1824   LUT3
+     4161   LUT4
+     5637   LUT5
+     3097   LUT6
+       41   MUXF7
+       20   MUXF8
+      434   OBUF
+        8   RAM32M16
+       28   RAM64M8
+      260   RAMB18E2
+      880   RAMB36E2
+        5 submodules
+        1   relay_bp_check_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.check_u
+        1   relay_bp_convergence_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.conv_u
+        1   relay_bp_memory_fabric_p4$relay_bp_single_engine_memory_p4_pipe.memory
+        1   relay_bp_relay_init_controller_p4$relay_bp_single_engine_memory_p4_pipe.relay_u
+        1   relay_bp_variable_controller_p4_pipe$relay_bp_single_engine_memory_p4_pipe.var_u
+

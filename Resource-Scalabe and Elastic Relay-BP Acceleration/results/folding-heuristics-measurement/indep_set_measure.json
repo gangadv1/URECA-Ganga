@@ -1,0 +1,35 @@
+{
+ "[[18,..]]": {
+  "n_variables": 1800,
+  "checks": 54,
+  "max_deg": 1102,
+  "mean_deg": 655.68,
+  "guarantee_nhood_n_over_(d+1)": 1.6319129646418857,
+  "upper_bound_indep_set": 54,
+  "min": 34,
+  "max": 11,
+  "arb": 17
+ },
+ "[[72,12,6]]": {
+  "n_variables": 16164,
+  "checks": 432,
+  "max_deg": 1649,
+  "mean_deg": 1043.8084632516704,
+  "guarantee_nhood_n_over_(d+1)": 9.796363636363637,
+  "upper_bound_indep_set": 432,
+  "min": 209,
+  "max": 69,
+  "arb": 114
+ },
+ "Gross [[144,12,12]]": {
+  "n_variables": 67752,
+  "checks": 1728,
+  "max_deg": 1661,
+  "mean_deg": 1109.2093517534538,
+  "guarantee_nhood_n_over_(d+1)": 40.765342960288805,
+  "upper_bound_indep_set": 1728,
+  "min": 709,
+  "max": 271,
+  "arb": 432
+ }
+}

@@ -1,0 +1,8 @@
+N,basis,LUT,FF,BRAM36_equiv,DSP,mean_cycles_M,p99_cycles_M
+1,synthesized parts summed,14451,2673,1010.0,1,726.7,7384
+2,synthesized parts summed,28976,5481,2020.0,2,471.3,2209
+4,linear extrapolation from N=1 (not synthesized),57804,10692,4040.0,4,375.6,1699
+8,linear extrapolation from N=1 (not synthesized),115608,21384,8080.0,8,301.3,648
+16,linear extrapolation from N=1 (not synthesized),231216,42768,16160.0,16,294.5,591
+1,hierarchical synthesis (no cross-block optimization),18278,3307,1010.0,1,726.7,7384
+2,"full N=2 top, hierarchical synthesis",37594,7414,2020.0,2,471.3,2209

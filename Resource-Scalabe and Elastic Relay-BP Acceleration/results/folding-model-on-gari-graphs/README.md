@@ -64,6 +64,6 @@ A separate recomputation of every total from the model's formulas (fixed + chunk
 ## Reproduce
 From the project directory (writes only to a fresh folder):
 ```sh
-python -B results/gari-folding-comparison-step1/run_folding_on_gari_graphs.py --output results/gari_folding_step1_rerun
+python -B results/folding-model-on-gari-graphs/run_folding_on_gari_graphs.py --output results/gari_folding_step1_rerun
 ```
 Takes about 90 s. `provenance.json` records input hashes and library versions; its `command` field shows the sandbox path used for this run.

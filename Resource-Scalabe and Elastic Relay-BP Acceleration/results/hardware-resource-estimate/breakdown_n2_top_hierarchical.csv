@@ -1,0 +1,11 @@
+block,LUT,FF,RAMB36,RAMB18,BRAM36_equiv,DSP,LUTRAM_cells
+check controller,3200,940,144,0,144.0,0,0
+convergence controller,1326,714,0,0,0.0,0,16
+datapath helpers,224,0,0,0,0.0,2,0
+engine top glue / other,2689,1246,0,176,88.0,0,0
+gamma RNG,606,436,0,0,0.0,0,0
+memory fabric: RAM banks,9386,240,1616,344,1788.0,0,56
+memory fabric: control/glue,15580,600,0,0,0.0,0,0
+relay-init controller,896,796,0,0,0.0,0,0
+variable controller,3687,2442,0,0,0.0,0,0
+TOTAL,37594,7414,1760,520,2020.0,2,72

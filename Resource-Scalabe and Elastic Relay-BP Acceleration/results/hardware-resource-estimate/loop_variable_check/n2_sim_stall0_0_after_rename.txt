@@ -1,0 +1,4 @@
+N2_SHOT_RESULT shot=0 converged=0 e0_completion=2877 e1_completion=2877 first_success=0 winner=0 same_cycle=0 cancel_req=0 cancel_ack=0 quiescent=0 cancelled0=0 cancelled1=0 cleanup=0 global_done=1 failed=0
+N2_SHOT_RESULT shot=1 converged=1 e0_completion=2878 e1_completion=2878 first_success=2877 winner=0 same_cycle=1 cancel_req=2878 cancel_ack=2879 quiescent=2879 cancelled0=0 cancelled1=1 cleanup=2 global_done=1 failed=0
+N2_SHOT_RESULT shot=2 converged=1 e0_completion=1187 e1_completion=1187 first_success=1186 winner=0 same_cycle=1 cancel_req=1187 cancel_ack=1188 quiescent=1188 cancelled0=0 cancelled1=1 cleanup=2 global_done=1 failed=0
+N2_INTERMEDIATE_RESULT shots=3 engines=2 paired_trajectories=6 failures=0 stall0=0 stall1=0
