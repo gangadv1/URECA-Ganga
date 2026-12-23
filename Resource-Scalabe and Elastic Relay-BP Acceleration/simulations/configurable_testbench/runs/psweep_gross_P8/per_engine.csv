@@ -1,0 +1,2 @@
+shot,engine,syndrome_converged,iterations,legs,natural_cycles,result_cycles,seed,rng_words,nonconvergence,syndrome_valid_logical_error,total_failure,decision_hash
+0,0,False,2,2,6396772,6396772,14952669490340151019,96516,1,0,1,37bf7941ed9df6d4d398282ab2cb61b4840b5c57ab6f0dd2914d54c28a10c020

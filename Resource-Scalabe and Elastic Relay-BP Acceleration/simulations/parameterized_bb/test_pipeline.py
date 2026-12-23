@@ -66,10 +66,10 @@ class Tests(unittest.TestCase):
     for key in a.files:np.testing.assert_array_equal(a[key],b[key])
   for name in ('circuit.stim','detector_error_model.dem','incidence.csv'):
    self.assertEqual(tb.sha(out/name),tb.sha(baseline/name))
-  freshmanifest=json.loads((out/'manifest.json').read_text());oldmanifest=json.loads((baseline/'manifest.json').read_text())
-  for key in ('circuit','sampling','schema_version'):self.assertEqual(freshmanifest[key],oldmanifest[key])
-  self.assertEqual({k:v for k,v in freshmanifest['graph'].items() if k!='code'}, {k:v for k,v in oldmanifest['graph'].items() if k!='code'})
-  self.assertEqual(freshmanifest['graph']['code'],'BB [[144,12,12]]')
+  fresh_manifest=json.loads((out/'manifest.json').read_text());oldmanifest=json.loads((baseline/'manifest.json').read_text())
+  for key in ('circuit','sampling','schema_version'):self.assertEqual(fresh_manifest[key],oldmanifest[key])
+  self.assertEqual({k:v for k,v in fresh_manifest['graph'].items() if k!='code'}, {k:v for k,v in oldmanifest['graph'].items() if k!='code'})
+  self.assertEqual(fresh_manifest['graph']['code'],'BB [[144,12,12]]')
  def test_parameter_validation(self):
   cfg=dict(BASE,l=3,m=6,A=[[1,0],[0,0],[0,1]],B=[[1,0],[0,0],[1,2]])
   for changes in [dict(l=0),dict(m=True),dict(physical_p=0),dict(rounds=0),dict(N=0),dict(P=3),dict(S=3),dict(A=[[1,0],[1,0],[0,1]]),dict(B=[[1,0]]),dict(A=[[.1,0],[0,0],[0,1]]),dict(noise_model='uniform_circuit'),dict(P=2,banking='weighted_ba2'),dict(N=2,engine_seeds=[1,1])]:

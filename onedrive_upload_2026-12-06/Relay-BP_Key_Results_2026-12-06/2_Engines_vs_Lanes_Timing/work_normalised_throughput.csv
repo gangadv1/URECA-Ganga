@@ -1,0 +1,8 @@
+design,P,edges_per_iteration,cycles_per_iteration,edges_per_cycle
+Relay-BP flooding BA2 (modeled),2,391320,4938450,0.07923943747532121
+GARI-style layered D_XZ greedy (modeled),2,57744,34438,1.676752424647192
+Relay-BP flooding BA2 (modeled),4,391320,3214635,0.12173077192278439
+GARI-style layered D_XZ greedy (modeled),4,57744,21146,2.730729215927362
+Relay-BP flooding BA2 (modeled),8,391320,2242866,0.17447319634788702
+GARI-style layered D_XZ greedy (modeled),8,57744,12762,4.524682651622003
+"GARI paper: whole expanded graph / 1,728+10 cycles (U/V unit overlaps D_X/D_Z per paper)",~35 (tiles 45),193248,1738,111.18987341772151
