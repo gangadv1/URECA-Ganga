@@ -1,0 +1,5 @@
+p,shots,both_fail,only_layered_fails,only_flooding_fails
+0.002,300,0,0,0
+0.003,500,1,1,0
+0.004,120,1,1,1
+0.005,30,2,1,2

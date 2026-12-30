@@ -1,0 +1,3 @@
+decoder,shots,N1_failures,N1_fail_pct_95CI,N1_nonconverged,N2_failures,N2_fail_pct_95CI,N1_mean_iters,N1_median_iters,N1_p99_iters,N2_mean_iters,N2_p99_iters
+layered,3500,8,0.23 (0.12-0.45),8,4,0.11 (0.04-0.29),85.0,38,864,66.4,454
+flooding,3500,7,0.20 (0.10-0.41),6,2,0.06 (0.02-0.21),132.5,106,778,107.0,412
