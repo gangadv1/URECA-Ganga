@@ -1,6 +1,6 @@
 # Example: graph layout over the P=4 folded datapath
 
-> Scope: professor-facing software-model illustration. This is not a new RTL
+> Scope: software-model illustration. This is not a new RTL
 > architecture and does not change Relay-BP equations or graph connectivity.
 
 ## 1. Mathematical decoding graph

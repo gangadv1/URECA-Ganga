@@ -61,7 +61,7 @@ cd vivado_ooc
 # then, for place and route (realistic Fmax and power):
 vivado -mode batch -source synth_ooc.tcl -tclargs relay_bp_single_engine_memory_p4_pipe <target-part> 4.0 1
 ```
-- Needs Vivado installed and the professor's target FPGA part (the default in the script is a placeholder).
+- Needs Vivado installed and the target FPGA part (the default in the script is a placeholder).
 - `parse_vivado_util.py` collects LUT/FF/BRAM/DSP into `vivado_resources.csv`. It has not been tested on a
   real Vivado report; check the first output by eye against the `.rpt` files.
 - None of the Vivado scripts were run here (no Vivado available).
