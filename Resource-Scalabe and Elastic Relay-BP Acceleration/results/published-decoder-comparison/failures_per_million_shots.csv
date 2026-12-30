@@ -1,0 +1,10 @@
+decoder,p,evidence,failures_per_million_shots,95CI_per_million,basis,source_value
+Flooding (ours),0.003,measured-software,"2,000","969 to 4,120","measured per shot, 12 rounds, Z-memory",7/3500
+Layered (ours),0.003,measured-software,"2,290","1,160 to 4,500","measured per shot, 12 rounds, Z-memory",8/3500
+"GARI, our run, same 640 shots",0.003,measured-software,"3,130","857 to 11,300","measured per shot, 12 rounds, Z-memory",2/640
+BP1000-OSD10 (Wang 2026),0.003,published,"2,526",,per round as stated,2.11e-04 per round
+Relay-BP-5 XYZ (PriorTilt paper),0.003,published,132,,"stated per cycle, treated as per round",1.10e-05 per round
+Relay-BP-5 XYZ (Relay-BP paper),0.003,published,84,,"LER definition not stated, treated as per round",7.00e-06 per round
+Relay-BP-1 XZ (PriorTilt paper),not stated,published,"1,306",,"stated per cycle, p not stated",1.09e-04 per round
+PriorTilt XYZ (PriorTilt paper),0.003,published,125,,"stated per cycle, treated as per round",1.04e-05 per round
+GARI-NMS x24 ensemble (Maan 2026),0.001,published,0.080,,per round as stated (Eq. 7),6.70e-09 per round
