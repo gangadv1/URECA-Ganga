@@ -1,8 +1,8 @@
 # Step 1: archived folding model on GARI's graphs
 
-**Evidence class: MODELED structural cycles** (software extrapolation of your archived service model; excludes
+**Evidence class: MODELED structural cycles** (software extrapolation of the archived service model; excludes
 controller/RNG/cancellation overhead). Nothing here is RTL, FPGA timing, or a GARI measurement.
-(Sonnet 5.5) in a cloud sandbox; rerun it on your machine before citing anything.
+It was run once in a cloud environment; rerun it locally before citing anything.
 
 ## What was run
 `run_folding_on_gari_graphs.py` reuses, unchanged, `results/graph-partitioning-folding-model/run_folding_layout_comparison.py`
