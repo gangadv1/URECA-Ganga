@@ -1,0 +1,48 @@
+{
+ "001": {
+  "shots": 300,
+  "assertion_passed": 300,
+  "assertion_failed": 0,
+  "converged": 300,
+  "agrees_with_saved_csv": 300,
+  "disagree_shots": [],
+  "full_syndrome_valid": 191
+ },
+ "002": {
+  "shots": 300,
+  "assertion_passed": 300,
+  "assertion_failed": 0,
+  "converged": 300,
+  "agrees_with_saved_csv": 300,
+  "disagree_shots": [],
+  "full_syndrome_valid": 147
+ },
+ "003": {
+  "shots": 300,
+  "assertion_passed": 300,
+  "assertion_failed": 0,
+  "converged": 299,
+  "agrees_with_saved_csv": 300,
+  "disagree_shots": [],
+  "full_syndrome_valid": 118
+ },
+ "004": {
+  "shots": 300,
+  "assertion_passed": 300,
+  "assertion_failed": 0,
+  "converged": 297,
+  "agrees_with_saved_csv": 300,
+  "disagree_shots": [],
+  "full_syndrome_valid": 65
+ },
+ "005": {
+  "shots": 300,
+  "assertion_passed": 300,
+  "assertion_failed": 0,
+  "converged": 289,
+  "agrees_with_saved_csv": 300,
+  "disagree_shots": [],
+  "full_syndrome_valid": 47
+ },
+ "seconds": 33
+}

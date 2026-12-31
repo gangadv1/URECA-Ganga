@@ -1,0 +1,5 @@
+p,shots,GARI_k1_fail,layered_N1_fail,flooding_N1_fail,GARI_k24_fail,layered_N2_fail,flooding_N2_fail,both_GARI_layered,only_layered,only_GARI_vs_layered,both_GARI_flooding,only_flooding,only_GARI_vs_flooding
+0.002,300,0,0,0,0,0,0,0,0,0,0,0,0
+0.003,3500,6,8,7,0,4,2,1,7,5,1,6,5
+0.004,120,2,2,2,0,2,1,1,1,1,0,2,2
+0.005,30,1,3,4,1,1,3,1,2,0,1,3,0
