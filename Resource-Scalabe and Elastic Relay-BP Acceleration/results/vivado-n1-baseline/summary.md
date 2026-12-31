@@ -17,7 +17,7 @@ No Vivado synthesis was launched. The repository does not specify a target board
 
 ## Missing decisions required before synthesis
 
-The supervisor/project owner must provide:
+Inputs required before synthesis:
 
 1. Exact Xilinx part number, including speed grade and package (for example, a complete `xc...` part string).
 2. Target board or SoC platform, if board-level constraints are intended.
