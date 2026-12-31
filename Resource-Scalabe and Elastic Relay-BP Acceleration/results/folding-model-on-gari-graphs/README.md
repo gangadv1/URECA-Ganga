@@ -1,8 +1,8 @@
 # Step 1: archived folding model on GARI's graphs
 
-**Evidence class: MODELED structural cycles** (software extrapolation of your archived service model; excludes
+**Evidence class: MODELED structural cycles** (software extrapolation of the archived service model; excludes
 controller/RNG/cancellation overhead). Nothing here is RTL, FPGA timing, or a GARI measurement.
-(Sonnet 5.5) in a cloud sandbox; rerun it on your machine before citing anything.
+Rerun locally before citing any number.
 
 ## What was run
 `run_folding_on_gari_graphs.py` reuses, unchanged, `results/graph-partitioning-folding-model/run_folding_layout_comparison.py`
@@ -22,7 +22,7 @@ The block slicing was checked in the script: no entry of those rows lies outside
 | dz | 936 | 8,784 | 30,672 | 35 | 32.8 | 6 |
 
 ## Validation gate (passed 6/6, exact)
-The same code reproduces your archived Gross numbers before any new-graph result is trusted:
+The same code reproduces the archived Gross numbers before any new-graph result is trusted:
 
 | layout | P | modeled cycles | reference | match |
 |---|---:|---:|---|---|
@@ -33,7 +33,7 @@ The same code reproduces your archived Gross numbers before any new-graph result
 | ba2 | 4 | 4,283,590 | archived BA2 result | True |
 | ba2 | 8 | 2,842,924 | 14 Sep update, BA2 P sweep (script not identified) | True |
 
-The two BA2 rows at P=2 and P=8 come from your 14 Sep update; the generic BA2 builder reproduces them exactly, so BA2 is not P=4-specific.
+The two BA2 rows at P=2 and P=8 come from the 14 Sep update; the generic BA2 builder reproduces them exactly, so BA2 is not P=4-specific.
 A separate recomputation of every total from the model's formulas (fixed + chunk + retry terms) matched all 30 rows.
 
 ## Results (cycles = one iteration + relay init)
@@ -56,7 +56,7 @@ A separate recomputation of every total from the model's formulas (fixed + chunk
 4. **Versus a GARI-style streaming pass.** The analytic bound (sum of ceil(check degree / P), one pass over D_X+D_Z) is 29,664 / 14,904 / 8,208 cycles at P=2/4/8, and exactly 1,728 at P=35, which equals GARI's reported cycles per iteration. The folded model is 39x / 51x / 72x above that bound. This is not a fair speedup estimate: our schedule is a three-pass flooding iteration with a serial per-variable controller, GARI's is a serial layered schedule. It does show where the gap comes from: per-variable controller cost, not bank conflicts. On D_X+D_Z, 14 x 16,704 = 233,856 cycles of per-variable cost alone is about 16x the entire one-pass bound at P=4.
 
 ## Not established here
-- Cycles per iteration is not latency: iteration counts differ (GARI native mean about 3.4 at p=0.002 per your reproduction; Relay-BP counts are in other folders) and Fmax is unknown.
+- Cycles per iteration is not latency: iteration counts differ (GARI native mean about 3.4 at p=0.002 per the native reproduction; Relay-BP counts are in other folders) and Fmax is unknown.
 - Our model runs flooding BP on the expanded graph; GARI runs a different algorithm and schedule on D_X/D_Z with U/V in a separate parallel unit. Same graph, different machine.
 - GARI's 45 tiles versus the graph's max check degree of 35 is unexplained (the paper's circuit is p=0.002; this graph is p=0.003).
 - The ideal-streaming column is analytic, not a GARI measurement. No confidence intervals apply; the model is deterministic.

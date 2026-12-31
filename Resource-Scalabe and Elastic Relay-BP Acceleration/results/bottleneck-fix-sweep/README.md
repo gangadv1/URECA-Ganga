@@ -12,6 +12,8 @@ banks; the per-iteration cost drops to 8k to 59k cycles. Fix B (same change): th
 W is both the number of lanes and the number of banks (more banks = a wider memory path).
 
 ## Results (mean modeled cycles per decode, Lat = 8, "middle" scenario: reordered checks + syndrome sweep)
+
+Note on the GARI reference: the 231k-cycle reference used in the GARI columns below is superseded. The measured GARI reference is about 13.3k cycles per decode (7.64 mean iterations x 1,738 cycles per iteration, 640 shots at p=0.003). Against the measured reference the same cycle counts are about 340x (W=16), 189x (W=32), 110x (W=64), 69x (W=128) and 47x (W=256) for N=1, and about 270x, 150x, 87x, 55x and 37x for N=2. The table is kept as originally computed.
 | W lanes/banks | Cycles per iteration | N=1 cycles | N=1 x GARI ref (231k) | N=1 speed-up vs current (264M) | N=2 cycles | N=2 x GARI ref (153k) |
 |---|---|---|---|---|---|---|
 | 16 | 58,989 | 4.51M | 19.5 | 59x | 3.59M | 23.4 |
@@ -19,8 +21,8 @@ W is both the number of lanes and the number of banks (more banks = a wider memo
 | 64 | 19,087 | 1.46M | 6.3 | 181x | 1.16M | 7.6 |
 | 128 | 11,986 | 0.92M | 4.0 | 288x | 0.73M | 4.8 |
 | 256 | 8,121 | 0.62M | 2.7 | 425x | 0.49M | 3.2 |
-Today: about 1,100x the GARI reference. Other scenarios are in `bottleneck_fix_sweep.csv`: optimistic (fused syndrome, incremental beliefs)
-gives 2.2x GARI at W=256, conservative (natural order, recompute sweeps) gives 7.0x.
+Today (flooding, about 264M cycles per decode, estimate): about 20,000x the measured GARI reference of 13.3k cycles (the earlier figure of about 1,100x used the superseded 231k reference). Other scenarios are in `bottleneck_fix_sweep.csv`: optimistic (fused syndrome, incremental beliefs)
+gives 2.2x the superseded reference at W=256 and conservative (natural order, recompute sweeps) gives 7.0x the superseded reference; against the measured reference these are about 38x and 123x.
 
 ## What it shows
 - Splitting the gain: at W=256 the cycles per iteration fall about 170x (1.38M -> 8.1k) and iterations about 2.5x (191 -> 76.5).

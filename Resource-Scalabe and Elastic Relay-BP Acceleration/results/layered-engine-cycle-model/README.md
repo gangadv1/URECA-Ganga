@@ -10,6 +10,6 @@ Scenarios: optimistic = reordered + fused syndrome + incremental beliefs; middle
 Reordering changes the update order, so it was re-measured in software (`run_layered_reordered.py`, order from W=256, Lat=8): 256/256 rows converged and logically correct, mean iterations 76.3 vs 68.9 (natural), max 1046 vs 478.
 Valid pairings: reordered iterations with optimistic/middle; natural iterations with conservative. `results/w256_lat8_summary.csv` also contains mismatched pairings (reordered + conservative, natural + optimistic): ignore those rows.
 
-Result at W=256, Lat=8, reordered, mean cycles per decode: N=1 505k (optimistic), 622k (middle); N=2 401k, 494k. Natural + conservative: 1.63M (N=1), 1.41M (N=2). GARI reference (same 128 shots, analytical): 231k (1 member), 153k (2).
+Result at W=256, Lat=8, reordered, mean cycles per decode: N=1 505k (optimistic), 622k (middle); N=2 401k, 494k. Natural + conservative: 1.63M (N=1), 1.41M (N=2). GARI reference (same 128 shots, analytical): 231k (1 member), 153k (2). Both are superseded: the measured GARI reference is about 13.3k cycles per decode (7.64 iterations x 1,738 cycles per iteration, 640 shots at p=0.003), so the layered N=1 and N=2 results above correspond to about 47x and 37x GARI (middle scenario), not 2.7x.
 Edges per check here are ~226 vs ~112 in GARI's graph, so GARI reads about half as many edges. GARI's exact lane count is not known to me.
 Not covered: LUT/DSP/Fmax, bank-assignment optimality (greedy), exactness of an incremental-belief hardware version, tail for GARI.

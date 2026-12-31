@@ -1,0 +1,11 @@
+decoder,p,failures,shots,per_shot_12_rounds,per_shot_95CI,per_round_Eq7,per_round_95CI
+"Relay-BP flooding (ours, measured-software)",0.001,0,512,0.00e+00,0.00e+00-7.45e-03,0.00e+00,0.00e+00-6.25e-04
+"Relay-BP flooding (ours, measured-software)",0.002,0,512,0.00e+00,0.00e+00-7.45e-03,0.00e+00,0.00e+00-6.25e-04
+"Relay-BP flooding (ours, measured-software)",0.003,7,3500,2.00e-03,9.69e-04-4.12e-03,1.67e-04,8.08e-05-3.45e-04
+"Relay-BP flooding (ours, measured-software)",0.004,2,120,1.67e-02,4.58e-03-5.87e-02,1.41e-03,3.83e-04-5.18e-03
+"Relay-BP flooding (ours, measured-software)",0.005,4,30,1.33e-01,5.31e-02-2.97e-01,1.28e-02,4.66e-03-3.61e-02
+"Relay-BP layered (ours, measured-software)",0.002,0,300,0.00e+00,0.00e+00-1.26e-02,0.00e+00,0.00e+00-1.07e-03
+"Relay-BP layered (ours, measured-software)",0.003,8,3500,2.29e-03,1.16e-03-4.50e-03,1.91e-04,9.67e-05-3.77e-04
+"Relay-BP layered (ours, measured-software)",0.004,2,120,1.67e-02,4.58e-03-5.87e-02,1.41e-03,3.83e-04-5.18e-03
+"Relay-BP layered (ours, measured-software)",0.005,3,30,1.00e-01,3.46e-02-2.56e-01,9.21e-03,2.98e-03-2.91e-02
+"GARI NMS, native stop rule (same 640 shots)",0.003,2,640,3.13e-03,8.57e-04-1.13e-02,2.61e-04,7.15e-05-9.53e-04
