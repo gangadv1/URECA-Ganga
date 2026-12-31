@@ -1,6 +1,6 @@
 # URECA Research Handoff — FPGA Relay-BP, Folding Heuristics, and GARI Comparison
 
-> **Purpose:** Give a new research assistant (Claude or another collaborator) enough context to understand the project, inspect the repository, and continue the work without treating unverified claims as established results.
+> **Purpose:** Give a new research assistant (a collaborator or an assistant) enough context to understand the project, inspect the repository, and continue the work without treating unverified claims as established results.
 >
 > **Status:** Working research brief, November 2026. Numerical observations below are from earlier experiments/reports and **must be verified against the repository, scripts, configurations, and raw archived outputs** before citation or publication. This is not a claim that the final architecture or heuristics have been proved superior.
 
@@ -363,6 +363,6 @@ The student wants to **understand every major concept** while developing the res
 - Never describe a modeled cycle reduction as measured FPGA speedup, or syndrome success as guaranteed logical success.
 - Do not claim the new heuristic outperforms *every* BP decoder without matched evidence. Aim to establish the strongest **defensible, clearly scoped contribution**.
 
-### Suggested first prompt to Claude
+### Suggested first prompt for a new collaborator
 
 > Read this handoff and inspect the actual repository. First identify the current Relay-BP folding architecture, N/P semantics, PE and bank schedule, and relevant software/RTL files. Then build a concise table of (1) what is implemented and validated, (2) what is only modeled, and (3) what is missing. Prioritize the folding/datapath comparison with GARI and a concrete, testable conflict-aware/min-cut heuristic. Cite actual code paths and paper sections; flag any mismatch with this handoff. Explain the concepts as we go, and do not claim improvements until measurements support them.
