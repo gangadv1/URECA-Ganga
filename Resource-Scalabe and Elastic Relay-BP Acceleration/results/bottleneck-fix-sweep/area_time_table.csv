@@ -1,0 +1,7 @@
+W,check_tile_LUT,check_tile_DSP,BRAM36_equiv_analytical,mean_cycles_N1,times_GARI_ref
+16,4286,16,477,4512658,19.5
+32,8532,32,485,2506828,10.9
+64,16990,64,533,1460156,6.3
+128,33813,128,565,916929,4.0
+256,67600,256,757,621256,2.7
+"flooding engine today (Yosys, N=1)",14111,1,1010,264000000,~1100

@@ -1,0 +1,46 @@
+W,Lat,scenario,ideal_check_cycles,bank_check_cycles,natural_order_sweep,reordered_sweep,extras,cycles_per_iter
+16,4,"optimistic: reordered, fused syndrome, incremental L",25848,30288,37108,30296,4235,34531
+16,4,"middle: reordered, + syndrome sweep",25848,30288,37108,30296,28693,58989
+16,4,"conservative: natural order, + syndrome sweep + L recompute",25848,30288,37108,30296,53151,90259
+16,8,"optimistic: reordered, fused syndrome, incremental L",25848,30288,43928,30296,4235,34531
+16,8,"middle: reordered, + syndrome sweep",25848,30288,43928,30296,28693,58989
+16,8,"conservative: natural order, + syndrome sweep + L recompute",25848,30288,43928,30296,53151,97079
+16,16,"optimistic: reordered, fused syndrome, incremental L",25848,30288,57568,30308,4235,34543
+16,16,"middle: reordered, + syndrome sweep",25848,30288,57568,30308,28693,59001
+16,16,"conservative: natural order, + syndrome sweep + L recompute",25848,30288,57568,30308,53151,110719
+32,4,"optimistic: reordered, fused syndrome, incremental L",13032,18410,25230,18414,2118,20532
+32,4,"middle: reordered, + syndrome sweep",13032,18410,25230,18414,14347,32761
+32,4,"conservative: natural order, + syndrome sweep + L recompute",13032,18410,25230,18414,26576,51806
+32,8,"optimistic: reordered, fused syndrome, incremental L",13032,18410,32050,18422,2118,20540
+32,8,"middle: reordered, + syndrome sweep",13032,18410,32050,18422,14347,32769
+32,8,"conservative: natural order, + syndrome sweep + L recompute",13032,18410,32050,18422,26576,58626
+32,16,"optimistic: reordered, fused syndrome, incremental L",13032,18410,45690,18449,2118,20567
+32,16,"middle: reordered, + syndrome sweep",13032,18410,45690,18449,14347,32796
+32,16,"conservative: natural order, + syndrome sweep + L recompute",13032,18410,45690,18449,26576,72266
+64,4,"optimistic: reordered, fused syndrome, incremental L",6552,11897,18717,11901,1059,12960
+64,4,"middle: reordered, + syndrome sweep",6552,11897,18717,11901,7174,19075
+64,4,"conservative: natural order, + syndrome sweep + L recompute",6552,11897,18717,11901,13289,32006
+64,8,"optimistic: reordered, fused syndrome, incremental L",6552,11897,25537,11913,1059,12972
+64,8,"middle: reordered, + syndrome sweep",6552,11897,25537,11913,7174,19087
+64,8,"conservative: natural order, + syndrome sweep + L recompute",6552,11897,25537,11913,13289,38826
+64,16,"optimistic: reordered, fused syndrome, incremental L",6552,11897,39177,11922,1059,12981
+64,16,"middle: reordered, + syndrome sweep",6552,11897,39177,11922,7174,19096
+64,16,"conservative: natural order, + syndrome sweep + L recompute",6552,11897,39177,11922,13289,52466
+128,4,"optimistic: reordered, fused syndrome, incremental L",3312,8376,15196,8384,530,8914
+128,4,"middle: reordered, + syndrome sweep",3312,8376,15196,8384,3588,11972
+128,4,"conservative: natural order, + syndrome sweep + L recompute",3312,8376,15196,8384,6646,21842
+128,8,"optimistic: reordered, fused syndrome, incremental L",3312,8376,22016,8398,530,8928
+128,8,"middle: reordered, + syndrome sweep",3312,8376,22016,8398,3588,11986
+128,8,"conservative: natural order, + syndrome sweep + L recompute",3312,8376,22016,8398,6646,28662
+128,16,"optimistic: reordered, fused syndrome, incremental L",3312,8376,35656,8425,530,8955
+128,16,"middle: reordered, + syndrome sweep",3312,8376,35656,8425,3588,12013
+128,16,"conservative: natural order, + syndrome sweep + L recompute",3312,8376,35656,8425,6646,42302
+256,4,"optimistic: reordered, fused syndrome, incremental L",1728,6307,13127,6312,265,6577
+256,4,"middle: reordered, + syndrome sweep",1728,6307,13127,6312,1794,8106
+256,4,"conservative: natural order, + syndrome sweep + L recompute",1728,6307,13127,6312,3323,16450
+256,8,"optimistic: reordered, fused syndrome, incremental L",1728,6307,19947,6327,265,6592
+256,8,"middle: reordered, + syndrome sweep",1728,6307,19947,6327,1794,8121
+256,8,"conservative: natural order, + syndrome sweep + L recompute",1728,6307,19947,6327,3323,23270
+256,16,"optimistic: reordered, fused syndrome, incremental L",1728,6307,33587,6384,265,6649
+256,16,"middle: reordered, + syndrome sweep",1728,6307,33587,6384,1794,8178
+256,16,"conservative: natural order, + syndrome sweep + L recompute",1728,6307,33587,6384,3323,36910

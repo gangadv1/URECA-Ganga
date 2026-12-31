@@ -1,0 +1,6 @@
+{"circuit_sha_ok": true, "dem_sha_ok": true, "samples_sha_ok": true, "cache_hashes_ok": true,
+ "dem_dims_detectors_observables_faults": [1728, 12, 67752], "H_equal_rederived_from_frozen_circuit": true, "L_equal_rederived_from_frozen_circuit": true,
+ "H_incidences": 391320, "expanded_shape": [18432, 84456], "group_sizes_A_B_Y": [7920, 8784, 51048], "groups_partition_all_faults": true,
+ "L_zero_on_A": true, "A_pure_X": true, "B_pure_Z": true, "Y_mixed": true, "top_order_is_permutation": true, "expanded_top_block_equals_DA_DB": true,
+ "panel_shots": 640, "resample_with_current_stim_reproduces_stored_samples": false,
+ "note": "stim 1.16.0 resampling at the stored seed does not reproduce the stored arrays (stored by stim 1.15.0); both decoders read the same stored bytes, so this does not affect the comparison"}

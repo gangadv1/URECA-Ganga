@@ -1,0 +1,5 @@
+relay_config,shots,relay_fail,relay_ci,relay_nonconv,relay_mean_iters,relay_median_iters,gari_fail_native_predicate,gari_ci,gari_fail_full_syndrome_predicate,gari_full_ci,gari_mean_iters,both_fail,only_relay_fails,only_gari_fails
+balanced,640,2,0.09-1.13,2,65.5,31.0,2,0.09-1.13,397,58.21-65.71,7.64,0,2,2
+high_success,640,1,0.03-0.88,0,102.2,70.0,2,0.09-1.13,397,58.21-65.71,7.64,0,1,2
+low_latency,640,18,1.79-4.40,18,48.1,31.0,2,0.09-1.13,397,58.21-65.71,7.64,1,17,1
+rescue_efficiency,640,21,2.16-4.96,20,76.5,70.0,2,0.09-1.13,397,58.21-65.71,7.64,1,20,1

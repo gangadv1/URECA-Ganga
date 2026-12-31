@@ -1,0 +1,17 @@
+resource_axis,latency_axis,N,P,value
+N,mean_cycles,1,8,430088822.5
+N,mean_cycles,2,8,278937383.9375
+N,mean_cycles,4,8,222324079.734375
+lanes,mean_cycles,1,2,948516308.3359375
+lanes,mean_cycles,2,2,615197545.625
+lanes,mean_cycles,2,4,400249877.65625
+lanes,mean_cycles,2,8,278937383.9375
+lanes,mean_cycles,4,8,222324079.734375
+N,p99_cycles,1,8,4370361896.0
+N,p99_cycles,2,8,1307216703.5200005
+N,p99_cycles,4,8,1005283084.1600015
+lanes,p99_cycles,1,2,9637791176.0
+lanes,p99_cycles,2,2,2882828663.890001
+lanes,p99_cycles,2,4,1875628598.2000008
+lanes,p99_cycles,2,8,1307216703.5200005
+lanes,p99_cycles,4,8,1005283084.1600015

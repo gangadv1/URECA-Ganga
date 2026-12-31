@@ -1,0 +1,118 @@
+{
+ "10": {
+  "instances": 60,
+  "mean_OPT": 4.766666666666667,
+  "mean_density": 0.34962962962962957,
+  "ARBITRARY": {
+   "mean_ratio": 1.1058402860369816,
+   "worst_ratio": 1.3888888888888888
+  },
+  "MAX-MAX": {
+   "mean_ratio": 1.0333337460911831,
+   "worst_ratio": 1.25
+  },
+  "MIN-MIN": {
+   "mean_ratio": 1.303215988826014,
+   "worst_ratio": 1.8181818181818181
+  },
+  "MIN-MAX": {
+   "mean_ratio": 1.0657515825135961,
+   "worst_ratio": 1.3157894736842106
+  },
+  "MAX-MIN": {
+   "mean_ratio": 1.0635846038019952,
+   "worst_ratio": 1.25
+  },
+  "INDFOLD": {
+   "mean_ratio": 3.316666666666667,
+   "worst_ratio": 5.0
+  }
+ },
+ "12": {
+  "instances": 60,
+  "mean_OPT": 5.9,
+  "mean_density": 0.35,
+  "ARBITRARY": {
+   "mean_ratio": 1.152889956522285,
+   "worst_ratio": 1.4285714285714286
+  },
+  "MAX-MAX": {
+   "mean_ratio": 1.046478545317021,
+   "worst_ratio": 1.3157894736842106
+  },
+  "MIN-MIN": {
+   "mean_ratio": 1.3569502626305359,
+   "worst_ratio": 2.0
+  },
+  "MIN-MAX": {
+   "mean_ratio": 1.0618011659615858,
+   "worst_ratio": 1.3043478260869565
+  },
+  "MAX-MIN": {
+   "mean_ratio": 1.071952789700166,
+   "worst_ratio": 1.3636363636363635
+  },
+  "INDFOLD": {
+   "mean_ratio": 3.966666666666667,
+   "worst_ratio": 6.0
+  }
+ },
+ "14": {
+  "instances": 60,
+  "mean_OPT": 6.85,
+  "mean_density": 0.35714285714285704,
+  "ARBITRARY": {
+   "mean_ratio": 1.1321678647296844,
+   "worst_ratio": 1.4
+  },
+  "MAX-MAX": {
+   "mean_ratio": 1.067581665024289,
+   "worst_ratio": 1.346153846153846
+  },
+  "MIN-MIN": {
+   "mean_ratio": 1.3473955829411282,
+   "worst_ratio": 1.75
+  },
+  "MIN-MAX": {
+   "mean_ratio": 1.083532223879035,
+   "worst_ratio": 1.25
+  },
+  "MAX-MIN": {
+   "mean_ratio": 1.0823768269777523,
+   "worst_ratio": 1.4583333333333335
+  },
+  "INDFOLD": {
+   "mean_ratio": 4.541666666666667,
+   "worst_ratio": 7.0
+  }
+ },
+ "16": {
+  "instances": 60,
+  "mean_OPT": 7.7,
+  "mean_density": 0.37416666666666665,
+  "ARBITRARY": {
+   "mean_ratio": 1.1131003974500477,
+   "worst_ratio": 1.3333333333333333
+  },
+  "MAX-MAX": {
+   "mean_ratio": 1.0554335158237156,
+   "worst_ratio": 1.3793103448275863
+  },
+  "MIN-MIN": {
+   "mean_ratio": 1.3329314994308805,
+   "worst_ratio": 1.75
+  },
+  "MIN-MAX": {
+   "mean_ratio": 1.0722920387094146,
+   "worst_ratio": 1.6
+  },
+  "MAX-MIN": {
+   "mean_ratio": 1.0760620749126526,
+   "worst_ratio": 1.6
+  },
+  "INDFOLD": {
+   "mean_ratio": 5.508333333333334,
+   "worst_ratio": 8.0
+  }
+ }
+}

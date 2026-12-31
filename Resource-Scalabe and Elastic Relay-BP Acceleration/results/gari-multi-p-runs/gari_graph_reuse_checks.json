@@ -1,0 +1,58 @@
+{
+ "001": {
+  "p": "001",
+  "H_identical": true,
+  "L_identical": true,
+  "n_faults": 67752,
+  "same_n": true,
+  "ratio_min": 0.33302182750247694,
+  "ratio_max": 0.3350491359049252,
+  "ratio_median": 0.333066322389714,
+  "target_ratio": 0.3333333333333333,
+  "prob_order_preserved_spearman": 0.9998217210184017,
+  "max_prob": 0.003391285811176295,
+  "min_prob": 6.669779853440971e-05
+ },
+ "002": {
+  "p": "002",
+  "H_identical": true,
+  "L_identical": true,
+  "n_faults": 67752,
+  "same_n": true,
+  "ratio_min": 0.6663549527629818,
+  "ratio_max": 0.6683804478435695,
+  "ratio_median": 0.6663994892647936,
+  "target_ratio": 0.6666666666666666,
+  "prob_order_preserved_spearman": 1.0,
+  "max_prob": 0.006765184226240636,
+  "min_prob": 0.00013345794395852595
+ },
+ "004": {
+  "p": "004",
+  "H_identical": true,
+  "L_identical": true,
+  "n_faults": 67752,
+  "same_n": true,
+  "ratio_min": 1.3299138444304064,
+  "ratio_max": 1.3339575953536154,
+  "ratio_median": 1.333868355440503,
+  "target_ratio": 1.3333333333333333,
+  "prob_order_preserved_spearman": 0.9998217210184017,
+  "max_prob": 0.013461064266059064,
+  "min_prob": 0.0002671657759360513
+ },
+ "005": {
+  "p": "005",
+  "H_identical": true,
+  "L_identical": true,
+  "n_faults": 67752,
+  "same_n": true,
+  "ratio_min": 1.658128021069507,
+  "ratio_max": 1.6682283668932707,
+  "ratio_median": 1.6680050579075707,
+  "target_ratio": 1.6666666666666667,
+  "prob_order_preserved_spearman": 0.9998217210184017,
+  "max_prob": 0.01678316828300224,
+  "min_prob": 0.0003341137136832484
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "evidence": "modeled, static structure only",
+  "P_values": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "graph": "graphs/generated/gross_circuit_level/memory_Z_r12_p0p003",
+  "runtime_s": 120.2918807240003
+}
